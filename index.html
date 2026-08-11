@@ -1,0 +1,1407 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1B2A44">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Su Arıtma Takip">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" type="image/png" sizes="192x192" href="data:image/png;base64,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">
+<link rel="manifest" id="manifestLink">
+<title>Seyfullah Öztürk | Su Arıtma Takip</title>
+<script>
+  // Uygulama simgesi ve tam ekran deneyimi için PWA manifest'i dinamik oluşturuluyor
+  (function(){
+    const manifest = {
+      name: "Su Arıtma Takip - Seyfullah Öztürk",
+      short_name: "Su Arıtma Takip",
+      start_url: ".",
+      display: "standalone",
+      background_color: "#F2EEDF",
+      theme_color: "#1B2A44",
+      icons: [
+        { src: "data:image/png;base64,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", sizes: "192x192", type: "image/png" },
+        { src: "data:image/png;base64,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", sizes: "512x512", type: "image/png" }
+      ]
+    };
+    const blob = new Blob([JSON.stringify(manifest)], { type: "application/json" });
+    document.getElementById("manifestLink").setAttribute("href", URL.createObjectURL(blob));
+  })();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg: #F2EEDF;
+    --surface: #FFFDF6;
+    --surface-2: #E9E4CD;
+    --ink: #1B2A3C;
+    --ink-soft: #5C6B62;
+    --border: #D8D1B6;
+    --brand: #5B6B3F;
+    --brand-dark: #1B2A44;
+    --aqua: #7C8B5A;
+    --ok: #4C6B3A;
+    --warn: #A6791F;
+    --danger: #9B4636;
+    --ok-bg: #E4E9D6;
+    --warn-bg: #F2E6C9;
+    --danger-bg: #F1DFD8;
+    --shadow: 0 1px 2px rgba(27,42,68,0.07), 0 8px 24px rgba(27,42,68,0.07);
+  }
+  *{box-sizing:border-box; -webkit-tap-highlight-color: transparent;}
+  html{ -webkit-text-size-adjust:100%; }
+  body{
+    margin:0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'Inter', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    overflow-x:hidden;
+  }
+  .wrap{
+    max-width: 1180px; margin: 0 auto;
+    padding: 16px 16px calc(60px + env(safe-area-inset-bottom, 0px));
+    padding-top: calc(16px + env(safe-area-inset-top, 0px));
+  }
+  @media (min-width: 720px){
+    .wrap{ padding: 28px 24px 80px; padding-top: calc(28px + env(safe-area-inset-top, 0px)); }
+  }
+  .hidden{ display:none !important; }
+
+  /* ---------- contact bar ---------- */
+  .contact-bar{
+    display:flex; gap:18px; flex-wrap:wrap; align-items:center;
+    background: var(--brand-dark); color:#F2EEDF; font-size:12.5px; font-weight:500;
+    padding:8px 16px; border-radius:10px; margin-bottom:18px;
+  }
+  .contact-bar span{ opacity:.95; }
+  .contact-bar a{ color:#EFE7B8; text-decoration:none; font-weight:700; margin-left:auto; }
+  .contact-bar a:hover{ text-decoration:underline; }
+
+  /* ---------- header ---------- */
+  header.top{
+    display:flex; align-items:flex-end; justify-content:space-between;
+    gap:20px; flex-wrap:wrap; margin-bottom:22px;
+  }
+  .brand{ display:flex; align-items:center; gap:12px; }
+  .brand svg{ flex-shrink:0; }
+  .brand h1{
+    font-family:'Space Grotesk', sans-serif; font-weight:700;
+    font-size:26px; margin:0; color:var(--brand-dark); letter-spacing:-0.01em;
+  }
+  .brand span{ display:block; font-size:12.5px; color:var(--ink-soft); margin-top:2px; }
+
+  .actions{ display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
+  .menu-btn{
+    width:44px; height:44px; border-radius:12px; border:1px solid var(--border);
+    background:var(--surface); display:flex; align-items:center; justify-content:center;
+    cursor:pointer; color:var(--brand-dark);
+  }
+  .search{ position:relative; }
+  .search input{
+    width:210px; padding:10px 12px 10px 34px; border-radius:10px;
+    border:1px solid var(--border); background:var(--surface);
+    font-family:'Inter'; font-size:13.5px; color:var(--ink);
+    outline:none; transition:border-color .15s;
+  }
+  .search input:focus{ border-color: var(--brand); }
+  .search svg{ position:absolute; left:11px; top:50%; transform:translateY(-50%); opacity:.5; }
+
+  button.primary{
+    background: var(--brand-dark); color:#fff; border:none; border-radius:10px;
+    padding:10px 16px; font-family:'Inter'; font-weight:600; font-size:13.5px;
+    cursor:pointer; display:flex; align-items:center; gap:8px; transition:background .15s, transform .1s;
+    white-space:nowrap;
+  }
+  button.primary:hover{ background:#0F1B2C; }
+  button.primary:active{ transform: scale(0.98); }
+  button.ghost{
+    background:none; border:1px solid var(--border); border-radius:10px; padding:9px 15px;
+    font-family:'Inter'; font-weight:600; font-size:13px; color:var(--ink-soft); cursor:pointer;
+    white-space:nowrap;
+  }
+  button.ghost:hover{ background:var(--surface-2); }
+
+  /* ---------- stat row ---------- */
+  .stats{ display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-bottom:22px; }
+  .stat{
+    background:var(--surface); border:1px solid var(--border); border-radius:14px;
+    padding:16px 18px; box-shadow:var(--shadow);
+  }
+  .stat .n{ font-family:'Space Grotesk'; font-weight:700; font-size:30px; line-height:1; }
+  .stat .l{ font-size:12.5px; color:var(--ink-soft); margin-top:6px; font-weight:500; }
+  .stat.ok .n{ color:var(--ok); }
+  .stat.warn .n{ color:var(--warn); }
+  .stat.danger .n{ color:var(--danger); }
+
+  /* ---------- home / feature cards ---------- */
+  .section-title{
+    font-family:'Space Grotesk'; font-size:15px; color:var(--brand-dark);
+    margin: 26px 0 14px; letter-spacing:.02em; text-transform:uppercase;
+    border-bottom:2px solid var(--border); padding-bottom:10px;
+  }
+  .card-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+  .feature-card{
+    background:var(--surface); border:1px solid var(--border); border-radius:14px;
+    padding:18px; cursor:pointer; box-shadow:var(--shadow); transition:transform .12s, border-color .12s;
+    position:relative;
+  }
+  .feature-card:hover{ transform:translateY(-2px); border-color:var(--brand); }
+  .feature-card h3{
+    font-family:'Space Grotesk'; font-size:15px; margin:0 0 10px; color:var(--brand-dark);
+    border-bottom:1px solid var(--border); padding-bottom:9px;
+  }
+  .feature-card p{ font-size:12.5px; color:var(--ink-soft); line-height:1.5; margin:0; min-height:56px; }
+  .feature-card .check{ position:absolute; right:16px; bottom:16px; }
+
+  .info-list{ list-style:none; margin:22px 0; padding:16px 18px; background:var(--surface); border:1px solid var(--border); border-radius:12px; }
+  .info-list li{ font-size:12.5px; color:var(--ink-soft); margin-bottom:7px; padding-left:16px; position:relative; }
+  .info-list li::before{ content:'•'; position:absolute; left:0; color:var(--brand); font-weight:700; }
+  .info-list li:last-child{ margin-bottom:0; }
+
+  .hero-text{ margin:30px 0 10px; }
+  .hero-text h2{ font-family:'Space Grotesk'; font-size:26px; color:var(--brand-dark); margin:0 0 10px; letter-spacing:-0.01em; }
+  .hero-text p{ font-size:14px; color:var(--ink-soft); line-height:1.6; max-width:640px; }
+
+  /* ---------- view head (module pages) ---------- */
+  .view-head{ display:flex; align-items:center; justify-content:space-between; gap:14px; flex-wrap:wrap; margin-bottom:18px; }
+  .view-head-left{ display:flex; align-items:center; gap:12px; }
+  .back-btn{
+    border:1px solid var(--border); background:var(--surface); border-radius:9px;
+    padding:8px 12px; font-size:12.5px; font-weight:600; color:var(--brand-dark); cursor:pointer;
+  }
+  .back-btn:hover{ background:var(--surface-2); }
+  .view-head h2{ font-family:'Space Grotesk'; font-size:19px; margin:0; color:var(--brand-dark); }
+  .view-actions{ display:flex; gap:8px; flex-wrap:wrap; }
+
+  /* ---------- table / panel ---------- */
+  .panel{
+    background:var(--surface); border:1px solid var(--border); border-radius:16px;
+    box-shadow:var(--shadow); overflow:hidden;
+  }
+  .panel-head{
+    display:flex; justify-content:space-between; align-items:center;
+    padding:16px 20px; border-bottom:1px solid var(--border); gap:10px; flex-wrap:wrap;
+  }
+  .panel-head h2{ font-family:'Space Grotesk'; font-size:15px; margin:0; color:var(--brand-dark); }
+  select#sortSel{
+    border:1px solid var(--border); border-radius:8px; padding:7px 10px;
+    font-family:'Inter'; font-size:12.5px; color:var(--ink-soft); background:var(--surface);
+  }
+
+  table{ width:100%; border-collapse:collapse; }
+  thead th{
+    text-align:left; font-size:11.5px; text-transform:uppercase; letter-spacing:.04em;
+    color:var(--ink-soft); padding:12px 20px; border-bottom:1px solid var(--border); font-weight:600;
+  }
+  tbody td{ padding:14px 20px; border-bottom:1px solid var(--surface-2); font-size:13.5px; vertical-align:middle; }
+  tbody tr:last-child td{ border-bottom:none; }
+  tbody tr:hover{ background: #FBF8EE; }
+
+  .name{ font-weight:600; }
+  .sub{ color:var(--ink-soft); font-size:12px; margin-top:2px; }
+  .mono{ font-family:'JetBrains Mono', monospace; font-size:12.5px; color:var(--ink-soft); }
+
+  .pill{
+    display:inline-flex; align-items:center; gap:6px; padding:4px 10px; border-radius:100px;
+    font-size:11.5px; font-weight:600;
+  }
+  .pill.ok{ background:var(--ok-bg); color:var(--ok); }
+  .pill.warn{ background:var(--warn-bg); color:var(--warn); }
+  .pill.danger{ background:var(--danger-bg); color:var(--danger); }
+  .pill .dot{ width:6px; height:6px; border-radius:50%; background:currentColor; }
+
+  .rowbtns{ display:flex; gap:6px; }
+  .iconbtn{
+    border:1px solid var(--border); background:#fff; border-radius:8px; width:30px; height:30px;
+    display:flex; align-items:center; justify-content:center; cursor:pointer; transition:background .15s, border-color .15s;
+    color: var(--ink-soft);
+  }
+  .iconbtn:hover{ background:var(--surface-2); }
+  .iconbtn.danger:hover{ background:var(--danger-bg); color:var(--danger); border-color:var(--danger-bg); }
+  .iconbtn.done:hover{ background:var(--ok-bg); color:var(--ok); border-color:var(--ok-bg); }
+
+  .empty{ padding:60px 20px; text-align:center; color:var(--ink-soft); }
+  .empty svg{ opacity:.35; margin-bottom:10px; }
+  .empty b{ display:block; color:var(--ink); font-family:'Space Grotesk'; font-size:15px; margin-bottom:4px; }
+
+  /* droplet gauge */
+  .drop-wrap{ display:flex; align-items:center; gap:10px; }
+  .drop-pct{ font-family:'JetBrains Mono'; font-size:11.5px; color:var(--ink-soft); width:32px; }
+
+  /* ---------- modal ---------- */
+  .overlay{
+    position:fixed; inset:0; background:rgba(27,42,68,0.45); display:none;
+    align-items:center; justify-content:center; z-index:50; padding:20px;
+    backdrop-filter: blur(2px);
+  }
+  .overlay.show{ display:flex; }
+  .modal{
+    background:#fff; border-radius:16px; width:100%; max-width:480px;
+    max-height:88vh; overflow-y:auto; box-shadow:0 20px 60px rgba(27,42,68,0.35);
+  }
+  .modal-head{
+    padding:18px 22px; border-bottom:1px solid var(--border);
+    display:flex; justify-content:space-between; align-items:center;
+  }
+  .modal-head h3{ margin:0; font-family:'Space Grotesk'; font-size:16px; color:var(--brand-dark); }
+  .modal-head button{ background:none; border:none; cursor:pointer; color:var(--ink-soft); padding:4px; }
+  .modal-body{ padding:20px 22px; }
+  .field{ margin-bottom:14px; }
+  .field label{ display:block; font-size:12.5px; font-weight:600; color:var(--ink-soft); margin-bottom:6px; }
+  .field input, .field textarea, .field select{
+    width:100%; padding:10px 12px; border:1px solid var(--border); border-radius:9px;
+    font-family:'Inter'; font-size:13.5px; color:var(--ink); outline:none; background:#fff;
+  }
+  .field input:focus, .field textarea:focus, .field select:focus{ border-color:var(--brand); }
+  .row2{ display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+  .field textarea{ resize:vertical; min-height:60px; font-family:'Inter'; }
+  .hint{ font-size:11.5px; color:var(--ink-soft); margin-top:4px; }
+  .modal-foot{
+    padding:16px 22px; border-top:1px solid var(--border);
+    display:flex; justify-content:flex-end; gap:10px;
+  }
+
+  .toast{
+    position:fixed; bottom:22px; left:50%; transform:translateX(-50%) translateY(20px);
+    background:var(--brand-dark); color:#fff; padding:11px 18px; border-radius:10px;
+    font-size:13px; font-weight:500; opacity:0; transition:opacity .2s, transform .2s; z-index:80;
+    box-shadow:0 8px 24px rgba(0,0,0,.2);
+  }
+  .toast.show{ opacity:1; transform:translateX(-50%) translateY(0); }
+
+  /* ---------- modal ---------- */
+  .overlay{
+    position:fixed; inset:0; background:rgba(27,42,68,0.45); display:none;
+    align-items:center; justify-content:center; z-index:50; padding:20px;
+    backdrop-filter: blur(2px);
+  }
+  .overlay.show{ display:flex; }
+  .modal{
+    background:#fff; border-radius:16px; width:100%; max-width:480px;
+    max-height:88vh; overflow-y:auto; box-shadow:0 20px 60px rgba(27,42,68,0.35);
+  }
+  .modal-head{
+    padding:18px 22px; border-bottom:1px solid var(--border);
+    display:flex; justify-content:space-between; align-items:center;
+    position:sticky; top:0; background:#fff; z-index:2;
+  }
+  .modal-head h3{ margin:0; font-family:'Space Grotesk'; font-size:16px; color:var(--brand-dark); }
+  .modal-head button{ background:none; border:none; cursor:pointer; color:var(--ink-soft); padding:6px; }
+  .modal-body{ padding:20px 22px; }
+  .field{ margin-bottom:14px; }
+  .field label{ display:block; font-size:12.5px; font-weight:600; color:var(--ink-soft); margin-bottom:6px; }
+  .field input, .field textarea, .field select{
+    width:100%; padding:11px 12px; border:1px solid var(--border); border-radius:9px;
+    font-family:'Inter'; font-size:16px; color:var(--ink); outline:none; background:#fff;
+  }
+  .field input:focus, .field textarea:focus, .field select:focus{ border-color:var(--brand); }
+  .row2{ display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+  .field textarea{ resize:vertical; min-height:60px; font-family:'Inter'; }
+  .hint{ font-size:11.5px; color:var(--ink-soft); margin-top:4px; }
+  .modal-foot{
+    padding:16px 22px; border-top:1px solid var(--border);
+    display:flex; justify-content:flex-end; gap:10px;
+    position:sticky; bottom:0; background:#fff;
+    padding-bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+  }
+
+  .toast{
+    position:fixed; bottom:22px; left:50%; transform:translateX(-50%) translateY(20px);
+    background:var(--brand-dark); color:#fff; padding:11px 18px; border-radius:10px;
+    font-size:13px; font-weight:500; opacity:0; transition:opacity .2s, transform .2s; z-index:80;
+    box-shadow:0 8px 24px rgba(0,0,0,.2); max-width:90vw; text-align:center;
+    bottom: calc(22px + env(safe-area-inset-bottom, 0px));
+  }
+  .toast.show{ opacity:1; transform:translateX(-50%) translateY(0); }
+
+  /* ---------- PIN kilit ekranı ---------- */
+  .lock-screen{
+    position:fixed; inset:0; background:var(--bg); z-index:300;
+    display:flex; align-items:center; justify-content:center; padding:24px;
+  }
+  .lock-screen.hidden{ display:none; }
+  .lock-card{
+    background:var(--surface); border:1px solid var(--border); border-radius:20px;
+    padding:34px 28px; max-width:360px; width:100%; text-align:center; box-shadow:var(--shadow);
+  }
+  .lock-card .lock-icon{ margin-bottom:14px; color:var(--brand-dark); }
+  .lock-card h2{ font-family:'Space Grotesk'; font-size:19px; color:var(--brand-dark); margin:0 0 6px; }
+  .lock-card p{ font-size:12.5px; color:var(--ink-soft); margin:0 0 20px; line-height:1.5; }
+  .pin-input{
+    width:100%; text-align:center; font-size:26px; letter-spacing:12px; padding:14px 10px 14px 22px;
+    border:1px solid var(--border); border-radius:12px; font-family:'JetBrains Mono'; margin-bottom:12px;
+    outline:none; color:var(--ink);
+  }
+  .pin-input:focus{ border-color:var(--brand); }
+  .pin-input.hidden{ display:none; }
+  .pin-error{ color:var(--danger); font-size:12px; margin:-4px 0 12px; min-height:16px; }
+  .lock-forgot{
+    margin-top:16px; font-size:12px; color:var(--ink-soft); text-decoration:underline;
+    cursor:pointer; background:none; border:none; font-family:'Inter'; padding:6px;
+  }
+
+  /* ================= RESPONSIVE: TABLET ================= */
+  @media (max-width: 900px){
+    .card-grid{ grid-template-columns:repeat(2,1fr); }
+  }
+
+  /* ================= RESPONSIVE: MOBİL ================= */
+  @media (max-width: 720px){
+    .stats{ grid-template-columns:1fr; gap:10px; }
+    .card-grid{ grid-template-columns:1fr; gap:12px; }
+    .feature-card p{ min-height:0; }
+
+    header.top{ align-items:stretch; }
+    .brand h1{ font-size:21px; }
+    .brand span{ font-size:11.5px; }
+    .actions{ width:100%; }
+    .actions .search{ flex:1 1 auto; }
+    .search input{ width:100%; }
+    .menu-btn{ flex-shrink:0; }
+
+    .contact-bar{ font-size:11.5px; padding:9px 12px; gap:8px 14px; }
+    .contact-bar a{ margin-left:0; flex-basis:100%; }
+
+    button.primary, button.ghost{ padding:12px 14px; font-size:13.5px; min-height:44px; }
+    .iconbtn{ width:38px; height:38px; }
+
+    .view-head{ gap:10px; }
+    .view-head h2{ font-size:16.5px; }
+    .view-actions{ width:100%; }
+    .view-actions button{ flex:1; }
+
+    .panel-head{ align-items:stretch; }
+    .panel-head > div{ width:100%; }
+    .panel-head .search{ flex:1; }
+
+    /* tabloları mobilde kart listesine çevir */
+    thead{ display:none; }
+    table, tbody, tr, td{ display:block; width:100%; }
+    tbody tr{
+      background:var(--surface); border:1px solid var(--border); border-radius:12px;
+      padding:12px 14px; margin-bottom:10px; box-shadow:var(--shadow);
+    }
+    tbody td{
+      padding:6px 0; border:none; display:flex; align-items:center; justify-content:space-between; gap:10px;
+    }
+    tbody td[data-label]::before{
+      content: attr(data-label); font-size:11px; font-weight:700; text-transform:uppercase;
+      letter-spacing:.03em; color:var(--ink-soft); flex-shrink:0;
+    }
+    tbody td.cell-actions{ justify-content:flex-end; padding-top:10px; margin-top:6px; border-top:1px dashed var(--border); }
+    tbody td.cell-actions::before{ display:none; }
+    .rowbtns{ margin-top:0; }
+    .drop-wrap{ justify-content:flex-end; }
+
+    /* modalı alt sayfa (bottom sheet) gibi göster */
+    .overlay{ align-items:flex-end; padding:0; }
+    .modal{ max-width:100%; border-radius:18px 18px 0 0; max-height:94vh; }
+    .modal-foot{ flex-wrap:wrap; }
+    .modal-foot button{ flex:1; }
+    .row2{ grid-template-columns:1fr; }
+  }
+
+  @media (max-width: 380px){
+    .brand h1{ font-size:19px; }
+    .card-grid{ gap:10px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="lock-screen" id="lockScreen">
+  <div class="lock-card">
+    <div class="lock-icon">
+      <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+    </div>
+    <h2 id="lockTitle">PIN Girin</h2>
+    <p id="lockSubtitle">Devam etmek için PIN kodunuzu girin.</p>
+    <div id="pinFields">
+      <input id="pinInput1" class="pin-input" type="password" inputmode="numeric" pattern="[0-9]*" maxlength="6" autocomplete="off" placeholder="••••">
+      <input id="pinInput2" class="pin-input hidden" type="password" inputmode="numeric" pattern="[0-9]*" maxlength="6" autocomplete="off" placeholder="PIN tekrar">
+    </div>
+    <div id="secFields" class="hidden">
+      <div class="field" style="text-align:left;">
+        <label>Güvenlik Sorunuz</label>
+        <input id="secQuestionInput" type="text" placeholder="Örn. Arabamın yakıt türü nedir?">
+      </div>
+      <div class="field" style="text-align:left;">
+        <label>Cevabınız</label>
+        <input id="secAnswerInput" type="text" placeholder="Cevabınızı yazın" autocomplete="off">
+      </div>
+    </div>
+    <div id="recoverFields" class="hidden">
+      <p style="font-weight:600; color:var(--brand-dark); font-size:13.5px; margin:0 0 10px; text-align:left;" id="recoverQuestionText"></p>
+      <div class="field" style="text-align:left;">
+        <input id="recoverAnswerInput" type="text" placeholder="Cevabınızı yazın" autocomplete="off">
+      </div>
+    </div>
+    <div class="pin-error" id="pinError"></div>
+    <button class="primary" id="pinSubmitBtn" style="width:100%; justify-content:center;">Devam Et</button>
+    <div><button class="lock-forgot" id="pinForgotBtn">PIN'imi unuttum</button></div>
+    <div><button class="lock-forgot hidden" id="pinBackBtn">← Geri dön</button></div>
+  </div>
+</div>
+
+<div class="wrap">
+
+  <div class="contact-bar">
+    <span>👤 Usta: <b>Seyfullah Öztürk</b></span>
+    <span>📍 Tokat / Erbaa ve Çevresi</span>
+    <a href="tel:+905418049707">📞 +90 541 804 97 07</a>
+  </div>
+
+  <!-- ================= HOME VIEW ================= -->
+  <div id="view-home" class="view">
+    <header class="top">
+      <div class="brand">
+        <svg width="38" height="38" viewBox="0 0 38 38" fill="none">
+          <circle cx="19" cy="19" r="19" fill="#1B2A44"/>
+          <path d="M19 8c4 6 8 10.5 8 15a8 8 0 1 1-16 0c0-4.5 4-9 8-15Z" fill="#7C8B5A"/>
+        </svg>
+        <div>
+          <h1>Su Arıtma Takip</h1>
+          <span>Seyfullah Öztürk — Erbaa ve çevresi su arıtma servisi</span>
+        </div>
+      </div>
+      <div class="actions">
+        <button class="ghost" id="quickCustomerBtn">+ Müşteri</button>
+        <button class="ghost" id="quickFilterBtn">+ Filtre</button>
+        <div class="menu-btn" title="Yedekleme" id="backupBtn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0-4-4m4 4 4-4M5 21h14"/></svg>
+        </div>
+        <div class="menu-btn" title="Modüllere git" onclick="document.querySelector('.card-grid').scrollIntoView({behavior:'smooth'})">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </div>
+      </div>
+    </header>
+
+    <div class="stats">
+      <div class="stat"><div class="n" data-stat="total">0</div><div class="l">Toplam cihaz / müşteri</div></div>
+      <div class="stat warn"><div class="n" data-stat="soon">0</div><div class="l">30 gün içinde filtre değişecek</div></div>
+      <div class="stat danger"><div class="n" data-stat="late">0</div><div class="l">Değişimi gecikmiş</div></div>
+    </div>
+
+    <h2 class="section-title">Su Arıtma Takip Modülleri</h2>
+    <div class="card-grid">
+      <div class="feature-card" data-view="hatirlatma">
+        <h3>Hatırlatmalar</h3>
+        <p>Aylık, 6 aylık, yıllık filtre değişim hatırlatmalarınızı otomatik takvimle takip edin.</p>
+        <div class="check">✅</div>
+      </div>
+      <div class="feature-card" data-view="gelirgider">
+        <h3>Gelir Gider Takibi</h3>
+        <p>Gelir ve gider işlemlerinizi kolayca kaydedin ve raporlayın.</p>
+        <div class="check">✅</div>
+      </div>
+      <div class="feature-card" data-view="stok">
+        <h3>Stok Takibi</h3>
+        <p>Filtre ve yedek parça stoklarınızı adet ve fiyatlarıyla takip edin.</p>
+        <div class="check">✅</div>
+      </div>
+      <div class="feature-card" data-view="ziyaret">
+        <h3>Ziyaretler Takibi</h3>
+        <p>Müşteri ziyaretlerinizi programlayın, detayları girin ve yönetin.</p>
+        <div class="check">✅</div>
+      </div>
+      <div class="feature-card" data-view="gorev">
+        <h3>Görev Takibi</h3>
+        <p>Kendinize veya ekibinize görev atayın ve durumunu takip edin.</p>
+        <div class="check">✅</div>
+      </div>
+      <div class="feature-card" data-view="borcalacak">
+        <h3>Borç - Alacak Takibi</h3>
+        <p>Müşteri borç ve alacaklarınızı kolayca takip edip raporlayın.</p>
+        <div class="check">✅</div>
+      </div>
+      <div class="feature-card" data-view="buhafta">
+        <h3>Bu Hafta Bakımlar</h3>
+        <p>Tarihi gelmiş ve bu hafta içinde gelecek bakımları görün, tek tıkla WhatsApp'tan hatırlatma gönderin.</p>
+        <div class="check">✅</div>
+      </div>
+    </div>
+
+    <ul class="info-list">
+      <li>Her modülde ilgili kayıtları tek tıkla ekleyebilir, düzenleyebilir ve silebilirsiniz.</li>
+      <li>Müşteri ve filtre eklemek için üstteki "+ Müşteri" / "+ Filtre" butonlarını her bölümden kullanabilirsiniz.</li>
+      <li>Filtre değişim tarihi yaklaşan veya gecikmiş müşteriler Hatırlatmalar bölümünde renkli olarak işaretlenir.</li>
+      <li>Tüm veriler cihazınızda saklanır, internet veya abonelik gerektirmez.</li>
+    </ul>
+
+    <div class="hero-text">
+      <h2>Su Arıtma Bakımlarınızı Takip Edin</h2>
+      <p>Tokat / Erbaa ve çevresinde su arıtma sektöründe sözleşme ve bakım takibinin ne kadar önemli olduğunu biliyoruz. Seyfullah Öztürk olarak, bakım zamanlarını, müşteri ziyaretlerini, stok ve gelir-gider süreçlerinizi tek bir programdan kolayca yönetebilirsiniz.</p>
+    </div>
+  </div>
+
+  <!-- ================= HATIRLATMALAR VIEW ================= -->
+  <div id="view-hatirlatma" class="view hidden">
+    <div class="view-head">
+      <div class="view-head-left">
+        <button class="back-btn" onclick="goHome()">← Ana Sayfa</button>
+        <h2>Hatırlatmalar — Filtre Değişim Takvimi</h2>
+      </div>
+      <div class="view-actions">
+        <button class="ghost" id="hatFilterBtn">+ Filtre</button>
+        <button class="primary" id="addBtn">+ Yeni Müşteri</button>
+      </div>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><div class="n" data-stat="total">0</div><div class="l">Toplam cihaz</div></div>
+      <div class="stat warn"><div class="n" data-stat="soon">0</div><div class="l">30 gün içinde filtre değişecek</div></div>
+      <div class="stat danger"><div class="n" data-stat="late">0</div><div class="l">Değişimi gecikmiş</div></div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-head">
+        <h2>Müşteriler</h2>
+        <div style="display:flex; gap:10px; align-items:center;">
+          <div class="search">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+            <input id="searchInput" type="text" placeholder="İsim veya telefon ara...">
+          </div>
+          <select id="sortSel">
+            <option value="urgent">Sıralama: Aciliyete göre</option>
+            <option value="name">Sıralama: İsme göre</option>
+            <option value="install">Sıralama: Kurulum tarihine göre</option>
+          </select>
+        </div>
+      </div>
+      <div id="tableHost"></div>
+    </div>
+  </div>
+
+  <!-- ================= GENERIC MODULE VIEWS ================= -->
+  <div id="view-gelirgider" class="view hidden module-view" data-module="gelirgider"></div>
+  <div id="view-stok" class="view hidden module-view" data-module="stok"></div>
+  <div id="view-ziyaret" class="view hidden module-view" data-module="ziyaret"></div>
+  <div id="view-gorev" class="view hidden module-view" data-module="gorev"></div>
+  <div id="view-borcalacak" class="view hidden module-view" data-module="borcalacak"></div>
+  <div id="view-buhafta" class="view hidden"></div>
+
+</div>
+
+<!-- Yedekleme Modal -->
+<div class="overlay" id="backupOverlay">
+  <div class="modal">
+    <div class="modal-head">
+      <h3>Yedekleme</h3>
+      <button id="backupCloseModal">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div class="modal-body">
+      <div class="field">
+        <label>Yedek Al</label>
+        <p class="hint" style="margin:0 0 10px;">Tüm müşteri, malzeme, gelir-gider, ziyaret, görev ve borç-alacak verilerinizi tek bir dosyaya indirin.</p>
+        <button class="primary" id="backupExportBtn" style="width:100%; justify-content:center;">Yedek Dosyası İndir</button>
+      </div>
+      <div class="field" style="margin-top:22px; padding-top:18px; border-top:1px solid var(--border);">
+        <label>Yedekten Geri Yükle</label>
+        <p class="hint" style="margin:0 0 10px;">Daha önce indirdiğiniz yedek dosyasını seçin. Mevcut veriler yedekteki verilerle değiştirilir.</p>
+        <input type="file" id="backupFileInput" accept="application/json" style="margin-bottom:10px;">
+        <button class="ghost" id="backupImportBtn" style="width:100%; justify-content:center;">Yedeği Geri Yükle</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Müşteri Modal -->
+<div class="overlay" id="overlay">
+  <div class="modal">
+    <div class="modal-head">
+      <h3 id="modalTitle">Yeni Müşteri</h3>
+      <button id="closeModal">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div class="modal-body">
+      <div class="field">
+        <label>Müşteri adı *</label>
+        <input id="f_name" type="text" placeholder="Ör. Ahmet Yılmaz">
+      </div>
+      <div class="row2">
+        <div class="field">
+          <label>Telefon</label>
+          <input id="f_phone" type="text" placeholder="05xx xxx xx xx">
+        </div>
+        <div class="field">
+          <label>Cihaz modeli</label>
+          <input id="f_model" type="text" placeholder="Ör. 7 Aşamalı Sistem">
+        </div>
+      </div>
+      <div class="field">
+        <label>Adres</label>
+        <input id="f_address" type="text" placeholder="Mahalle, ilçe, il">
+      </div>
+      <div class="row2">
+        <div class="field">
+          <label>Kurulum tarihi</label>
+          <input id="f_install" type="date">
+        </div>
+        <div class="field">
+          <label>Son filtre değişimi</label>
+          <input id="f_last" type="date">
+        </div>
+      </div>
+      <div class="field">
+        <label>Filtre değişim periyodu (ay)</label>
+        <input id="f_period" type="number" min="1" max="36" value="6">
+        <div class="hint">Sonraki değişim tarihi bu periyoda göre otomatik hesaplanır.</div>
+      </div>
+      <div class="field">
+        <label>Notlar</label>
+        <textarea id="f_notes" placeholder="Kabin numarası, özel talimatlar vs."></textarea>
+      </div>
+    </div>
+    <div class="modal-foot">
+      <button class="ghost" id="cancelBtn">Vazgeç</button>
+      <button class="primary" id="saveBtn">Kaydet</button>
+    </div>
+  </div>
+</div>
+
+<!-- Genel Modül Modalı (Stok / Gelir-Gider / Ziyaret / Görev / Borç-Alacak) -->
+<div class="overlay" id="modOverlay">
+  <div class="modal">
+    <div class="modal-head">
+      <h3 id="modModalTitle">Kayıt Ekle</h3>
+      <button id="modCloseModal">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div class="modal-body" id="modFieldsHost"></div>
+    <div class="modal-foot">
+      <button class="ghost" id="modCancelBtn">Vazgeç</button>
+      <button class="primary" id="modSaveBtn">Kaydet</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+/* ============ ORTAK YARDIMCI FONKSİYONLAR ============ */
+const $ = sel => document.querySelector(sel);
+function uid(){ return 'c' + Date.now().toString(36) + Math.random().toString(36).slice(2,7); }
+function escapeHtml(str){ const d = document.createElement('div'); d.textContent = str==null?'':str; return d.innerHTML; }
+function showToast(msg){
+  const t = $('#toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  clearTimeout(showToast._t);
+  showToast._t = setTimeout(()=> t.classList.remove('show'), 2200);
+}
+function fmt(d){
+  if(!d) return '—';
+  const dt = (d instanceof Date) ? d : new Date(d);
+  if(isNaN(dt)) return '—';
+  return dt.toLocaleDateString('tr-TR', { day:'2-digit', month:'short', year:'numeric' });
+}
+function addMonths(dateStr, months){
+  const d = new Date(dateStr);
+  d.setMonth(d.getMonth() + Number(months));
+  return d;
+}
+function daysBetween(a, b){ return Math.round((a - b) / (1000*60*60*24)); }
+
+/* ============ WHATSAPP ENTEGRASYONU ============ */
+/* NOT: Gerçek "otomatik/arka planda SMS gönderme" WhatsApp Business API veya ücretli bir
+   SMS servisi gerektirir. Ücretsiz ve tarayıcıdan çalışan yöntem: wa.me bağlantısı ile
+   WhatsApp'ı mesaj hazır şekilde açmak. Mesajı göndermek için tek tık (Gönder) yeterli. */
+function toWaNumber(phone){
+  let digits = (phone||'').replace(/\D/g,'');
+  if(!digits) return '';
+  if(digits.startsWith('0')) digits = '90' + digits.slice(1);
+  else if(digits.length === 10) digits = '90' + digits;
+  else if(!digits.startsWith('90')) digits = '90' + digits;
+  return digits;
+}
+function waLink(phone, message){
+  const num = toWaNumber(phone);
+  return `https://wa.me/${num}?text=${encodeURIComponent(message)}`;
+}
+function sendWaWelcome(name, phone){
+  if(!phone) return;
+  const msg = `Merhaba ${name}, ben Seyfullah Öztürk. Su arıtma cihazınızın bakım ve filtre takibini yapmak üzere sizi kayıtlarımıza aldım. İhtiyacınız olduğunda bu numaradan bana ulaşabilirsiniz. İyi günler dilerim.\n📍 Tokat / Erbaa ve çevresi\n📞 +90 541 804 97 07`;
+  window.open(waLink(phone, msg), '_blank');
+}
+function sendWaReminder(id){
+  const c = customers.find(x => x.id === id);
+  if(!c) return;
+  if(!c.phone){ showToast('Bu müşterinin telefon numarası kayıtlı değil'); return; }
+  const s = getStatus(c);
+  const durum = s.level === 'danger' ? `filtre değişim tarihi ${Math.abs(s.daysLeft)} gün geçti` : 'filtre değişim zamanı geldi';
+  const msg = `Merhaba ${c.name}, ben Seyfullah Öztürk. Su arıtma cihazınızın ${durum}. Uygun olduğunuz bir günü belirtirseniz bakımınızı planlayalım.\n📞 +90 541 804 97 07`;
+  window.open(waLink(c.phone, msg), '_blank');
+  showToast(`${c.name} için WhatsApp açıldı, Gönder'e basmanız yeterli`);
+}
+
+/* ============ NAVİGASYON ============ */
+function navigate(view){
+  document.querySelectorAll('.view').forEach(v => v.classList.add('hidden'));
+  const target = document.getElementById('view-' + view);
+  if(target) target.classList.remove('hidden');
+  window.scrollTo({top:0, behavior:'smooth'});
+  if(MODULES[view]) renderModuleView(view);
+  if(view === 'hatirlatma') renderHatirlatma();
+  if(view === 'buhafta') renderBuHafta();
+}
+function goHome(){ navigate('home'); }
+document.querySelectorAll('.feature-card').forEach(card => {
+  card.addEventListener('click', () => navigate(card.dataset.view));
+});
+
+/* ============ MÜŞTERİ / FİLTRE DEĞİŞİM TAKİBİ (Hatırlatmalar) ============ */
+const STORE_KEY = 'customers';
+let customers = [];
+let editingId = null;
+
+function getStatus(c){
+  const period = Number(c.period) || 6;
+  const last = c.last ? new Date(c.last) : (c.install ? new Date(c.install) : null);
+  if(!last) return { next:null, pct:null, level:'ok', daysLeft:null };
+  const next = addMonths(c.last || c.install, period);
+  const today = new Date(); today.setHours(0,0,0,0);
+  const totalDays = daysBetween(next, last) || (period*30);
+  const elapsed = daysBetween(today, last);
+  let pct = 1 - (elapsed / totalDays);
+  pct = Math.max(0, Math.min(1, pct));
+  const daysLeft = daysBetween(next, today);
+  let level = 'ok';
+  if(daysLeft < 0) level = 'danger';
+  else if(daysLeft <= 30) level = 'warn';
+  return { next, pct, level, daysLeft };
+}
+function droplet(pct, level){
+  const colors = { ok:'#4C6B3A', warn:'#A6791F', danger:'#9B4636' };
+  const col = colors[level];
+  const h = 22, w = 18;
+  const fillY = h - (h * pct);
+  const clipId = 'clip' + Math.random().toString(36).slice(2,8);
+  return `
+  <svg width="${w}" height="${h}" viewBox="0 0 18 22" fill="none">
+    <defs><clipPath id="${clipId}"><path d="M9 1c3.2 4.8 7 8.6 7 12.4A7 7 0 1 1 2 13.4C2 9.6 5.8 5.8 9 1Z"/></clipPath></defs>
+    <path d="M9 1c3.2 4.8 7 8.6 7 12.4A7 7 0 1 1 2 13.4C2 9.6 5.8 5.8 9 1Z" fill="#EAF2F1" stroke="${col}" stroke-width="1.2"/>
+    <g clip-path="url(#${clipId})"><rect x="0" y="${fillY}" width="18" height="${h}" fill="${col}" opacity="0.85"/></g>
+  </svg>`;
+}
+function statusLabel(s){
+  if(s.next === null) return { text:'Tarih girilmedi', cls:'warn' };
+  if(s.level === 'danger') return { text: `${Math.abs(s.daysLeft)} gün gecikti`, cls:'danger' };
+  if(s.level === 'warn') return { text: `${s.daysLeft} gün kaldı`, cls:'warn' };
+  return { text: `${s.daysLeft} gün kaldı`, cls:'ok' };
+}
+function updateStatEls(){
+  const allStatus = customers.map(getStatus);
+  const total = customers.length;
+  const soon = allStatus.filter(s => s.level==='warn').length;
+  const late = allStatus.filter(s => s.level==='danger').length;
+  document.querySelectorAll('[data-stat="total"]').forEach(el => el.textContent = total);
+  document.querySelectorAll('[data-stat="soon"]').forEach(el => el.textContent = soon);
+  document.querySelectorAll('[data-stat="late"]').forEach(el => el.textContent = late);
+}
+function renderHatirlatma(){
+  const tableHost = $('#tableHost');
+  if(!tableHost) return;
+  const q = $('#searchInput').value.trim().toLowerCase();
+  const sortMode = $('#sortSel').value;
+  let list = customers.filter(c => !q || c.name.toLowerCase().includes(q) || (c.phone||'').includes(q));
+  const enriched = list.map(c => ({ c, s: getStatus(c) }));
+  if(sortMode === 'name'){ enriched.sort((a,b) => a.c.name.localeCompare(b.c.name, 'tr')); }
+  else if(sortMode === 'install'){ enriched.sort((a,b) => new Date(b.c.install||0) - new Date(a.c.install||0)); }
+  else { enriched.sort((a,b) => { const da=a.s.daysLeft===null?99999:a.s.daysLeft; const db=b.s.daysLeft===null?99999:b.s.daysLeft; return da-db; }); }
+  updateStatEls();
+  if(enriched.length === 0){
+    tableHost.innerHTML = `
+      <div class="empty">
+        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2c4 6 8 10 8 14a8 8 0 1 1-16 0c0-4 4-8 8-14Z"/></svg>
+        <b>${customers.length===0 ? 'Henüz müşteri eklenmedi' : 'Sonuç bulunamadı'}</b>
+        ${customers.length===0 ? 'Sağ üstteki "Yeni Müşteri" butonuyla ilk cihazı ekleyin.' : 'Arama terimini değiştirmeyi deneyin.'}
+      </div>`;
+    return;
+  }
+  const rows = enriched.map(({c, s}) => {
+    const lbl = statusLabel(s);
+    const pct = s.pct === null ? 0 : s.pct;
+    return `
+    <tr>
+      <td data-label="Filtre ömrü"><div class="drop-wrap">${droplet(pct, s.level)}<span class="drop-pct">${s.pct===null?'—':Math.round(pct*100)+'%'}</span></div></td>
+      <td data-label="Müşteri"><div class="name">${escapeHtml(c.name)}</div>${c.model ? `<div class="sub">${escapeHtml(c.model)}</div>` : ''}</td>
+      <td class="mono" data-label="Telefon">${c.phone ? escapeHtml(c.phone) : '—'}</td>
+      <td class="mono" data-label="Kurulum">${fmt(c.install)}</td>
+      <td class="mono" data-label="Sonraki değişim">${s.next ? fmt(s.next) : '—'}</td>
+      <td data-label="Durum"><span class="pill ${lbl.cls}"><span class="dot"></span>${lbl.text}</span></td>
+      <td class="cell-actions">
+        <div class="rowbtns">
+          <button class="iconbtn done" title="Filtre bugün değiştirildi" data-act="done" data-id="${c.id}"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5"/></svg></button>
+          <button class="iconbtn" title="Düzenle" data-act="edit" data-id="${c.id}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></button>
+          <button class="iconbtn danger" title="Sil" data-act="del" data-id="${c.id}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2m2 0-1 14a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2L6 6"/></svg></button>
+        </div>
+      </td>
+    </tr>`;
+  }).join('');
+  tableHost.innerHTML = `
+    <table>
+      <thead><tr><th>Filtre ömrü</th><th>Müşteri</th><th>Telefon</th><th>Kurulum</th><th>Sonraki değişim</th><th>Durum</th><th></th></tr></thead>
+      <tbody>${rows}</tbody>
+    </table>`;
+  tableHost.querySelectorAll('button[data-act]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const id = btn.dataset.id, act = btn.dataset.act;
+      if(act === 'edit') openCustomerModal(id);
+      if(act === 'del') deleteCustomer(id);
+      if(act === 'done') markDone(id);
+    });
+  });
+}
+async function loadCustomers(){
+  try{
+    const raw = localStorage.getItem(STORE_KEY);
+    customers = raw ? JSON.parse(raw) : [];
+  }catch(e){ customers = []; }
+  updateStatEls();
+  renderHatirlatma();
+}
+async function saveCustomers(){
+  try{ localStorage.setItem(STORE_KEY, JSON.stringify(customers)); }
+  catch(e){ showToast('Kaydetme sırasında bir sorun oluştu'); }
+}
+function openCustomerModal(id){
+  editingId = id || null;
+  const c = id ? customers.find(x => x.id === id) : null;
+  $('#modalTitle').textContent = c ? 'Müşteriyi Düzenle' : 'Yeni Müşteri';
+  $('#f_name').value = c ? c.name : '';
+  $('#f_phone').value = c ? c.phone||'' : '';
+  $('#f_model').value = c ? c.model||'' : '';
+  $('#f_address').value = c ? c.address||'' : '';
+  $('#f_install').value = c ? c.install||'' : '';
+  $('#f_last').value = c ? c.last||'' : '';
+  $('#f_period').value = c ? (c.period||6) : 6;
+  $('#f_notes').value = c ? c.notes||'' : '';
+  $('#overlay').classList.add('show');
+  setTimeout(()=> $('#f_name').focus(), 50);
+}
+function closeCustomerModal(){ $('#overlay').classList.remove('show'); editingId = null; }
+function saveCustomer(){
+  const name = $('#f_name').value.trim();
+  if(!name){ showToast('Müşteri adı gerekli'); $('#f_name').focus(); return; }
+  const data = {
+    name, phone: $('#f_phone').value.trim(), model: $('#f_model').value.trim(),
+    address: $('#f_address').value.trim(), install: $('#f_install').value,
+    last: $('#f_last').value || $('#f_install').value, period: Number($('#f_period').value) || 6,
+    notes: $('#f_notes').value.trim(),
+  };
+  const isNew = !editingId;
+  if(editingId){
+    const idx = customers.findIndex(c => c.id === editingId);
+    customers[idx] = { ...customers[idx], ...data };
+    showToast('Müşteri güncellendi');
+  } else {
+    customers.push({ id: uid(), ...data });
+    showToast('Müşteri eklendi');
+  }
+  saveCustomers(); closeCustomerModal(); renderHatirlatma(); updateStatEls();
+  if(isNew && data.phone){
+    sendWaWelcome(data.name, data.phone);
+    showToast(`${data.name} için WhatsApp tanıtım mesajı açıldı`);
+  }
+}
+function deleteCustomer(id){
+  const c = customers.find(x => x.id === id);
+  if(!c) return;
+  if(!confirm(`${c.name} silinsin mi?`)) return;
+  customers = customers.filter(x => x.id !== id);
+  saveCustomers(); renderHatirlatma(); updateStatEls();
+  showToast('Müşteri silindi');
+}
+function markDone(id){
+  const c = customers.find(x => x.id === id);
+  if(!c) return;
+  c.last = new Date().toISOString().slice(0,10);
+  saveCustomers(); renderHatirlatma(); updateStatEls();
+  showToast(`${c.name} için filtre değişimi bugüne işlendi`);
+}
+
+/* ============ GENEL MODÜLLER (Stok / Gelir-Gider / Ziyaret / Görev / Borç-Alacak) ============ */
+const MODULES = {
+  stok: {
+    title: 'Stok Takibi', addLabel: '+ Filtre Ekle', storeKey: 'stok_data', recordName: 'Filtre',
+    fields: [
+      {key:'name', label:'Filtre / ürün adı', type:'text', required:true},
+      {key:'qty', label:'Stok adedi', type:'number'},
+      {key:'unit', label:'Birim', type:'text', placeholder:'adet, kutu, m...'},
+      {key:'price', label:'Birim fiyat (₺)', type:'number'},
+      {key:'notes', label:'Not', type:'text'},
+    ],
+    columns: [{key:'name',label:'Ürün'},{key:'qty',label:'Adet'},{key:'unit',label:'Birim'},{key:'price',label:'Birim Fiyat',fmt:'currency'}],
+  },
+  gelirgider: {
+    title: 'Gelir Gider Takibi', addLabel: '+ Kayıt Ekle', storeKey: 'gelirgider_data', recordName: 'Kayıt',
+    fields: [
+      {key:'type', label:'Tür', type:'select', options:['Gelir','Gider'], required:true},
+      {key:'amount', label:'Tutar (₺)', type:'number', required:true},
+      {key:'description', label:'Açıklama', type:'text'},
+      {key:'date', label:'Tarih', type:'date'},
+    ],
+    columns: [{key:'type',label:'Tür'},{key:'amount',label:'Tutar',fmt:'currency'},{key:'description',label:'Açıklama'},{key:'date',label:'Tarih',fmt:'date'}],
+  },
+  ziyaret: {
+    title: 'Ziyaretler Takibi', addLabel: '+ Ziyaret Ekle', storeKey: 'ziyaret_data', recordName: 'Ziyaret',
+    fields: [
+      {key:'customerId', label:'Müşteri', type:'customer'},
+      {key:'date', label:'Tarih', type:'date'},
+      {key:'note', label:'Detay', type:'text'},
+    ],
+    columns: [{key:'customerId',label:'Müşteri',fmt:'customer'},{key:'date',label:'Tarih',fmt:'date'},{key:'note',label:'Detay'}],
+  },
+  gorev: {
+    title: 'Görev Takibi', addLabel: '+ Görev Ekle', storeKey: 'gorev_data', recordName: 'Görev',
+    fields: [
+      {key:'title', label:'Görev', type:'text', required:true},
+      {key:'assignee', label:'Atanan kişi', type:'text'},
+      {key:'dueDate', label:'Tarih', type:'date'},
+      {key:'status', label:'Durum', type:'select', options:['Bekliyor','Devam Ediyor','Tamamlandı']},
+    ],
+    columns: [{key:'title',label:'Görev'},{key:'assignee',label:'Kişi'},{key:'dueDate',label:'Tarih',fmt:'date'},{key:'status',label:'Durum',fmt:'status'}],
+  },
+  borcalacak: {
+    title: 'Borç - Alacak Takibi', addLabel: '+ Kayıt Ekle', storeKey: 'borcalacak_data', recordName: 'Kayıt',
+    fields: [
+      {key:'customerId', label:'Müşteri', type:'customer'},
+      {key:'type', label:'Tür', type:'select', options:['Borç','Alacak'], required:true},
+      {key:'amount', label:'Tutar (₺)', type:'number', required:true},
+      {key:'date', label:'Tarih', type:'date'},
+      {key:'note', label:'Not', type:'text'},
+    ],
+    columns: [{key:'customerId',label:'Müşteri',fmt:'customer'},{key:'type',label:'Tür'},{key:'amount',label:'Tutar',fmt:'currency'},{key:'date',label:'Tarih',fmt:'date'}],
+  },
+};
+const moduleData = {}; // { stok: [...], gelirgider: [...], ... }
+let modEditing = { module:null, id:null };
+
+async function loadModuleData(name){
+  const cfg = MODULES[name];
+  try{
+    const raw = localStorage.getItem(cfg.storeKey);
+    moduleData[name] = raw ? JSON.parse(raw) : [];
+  }catch(e){ moduleData[name] = []; }
+}
+async function saveModuleData(name){
+  try{ localStorage.setItem(MODULES[name].storeKey, JSON.stringify(moduleData[name]||[])); }
+  catch(e){ showToast('Kaydetme sırasında bir sorun oluştu'); }
+}
+function customerName(id){
+  const c = customers.find(x => x.id === id);
+  return c ? c.name : '—';
+}
+function formatCell(field, value){
+  if(value === undefined || value === null || value === '') return '—';
+  if(field.fmt === 'date') return `<span class="mono">${fmt(value)}</span>`;
+  if(field.fmt === 'currency') return `<span class="mono">${Number(value).toLocaleString('tr-TR')} ₺</span>`;
+  if(field.fmt === 'customer') return escapeHtml(customerName(value));
+  if(field.fmt === 'status'){
+    const cls = value==='Tamamlandı' ? 'ok' : value==='Devam Ediyor' ? 'warn' : 'danger';
+    return `<span class="pill ${cls}"><span class="dot"></span>${escapeHtml(value)}</span>`;
+  }
+  return escapeHtml(String(value));
+}
+function renderModuleView(name){
+  const cfg = MODULES[name];
+  const host = document.getElementById('view-' + name);
+  if(!moduleData[name]){
+    host.innerHTML = `<div class="empty">Yükleniyor...</div>`;
+    loadModuleData(name).then(() => renderModuleView(name));
+    return;
+  }
+  const records = moduleData[name];
+  const rowsHtml = records.length === 0 ? `
+    <div class="empty">
+      <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 8v5l3 2"/></svg>
+      <b>Henüz kayıt yok</b>
+      "${cfg.addLabel}" butonuyla ilk ${cfg.recordName.toLowerCase()} kaydını ekleyin.
+    </div>` : `
+    <table>
+      <thead><tr>${cfg.columns.map(c => `<th>${c.label}</th>`).join('')}<th></th></tr></thead>
+      <tbody>
+        ${records.map(r => `
+          <tr>
+            ${cfg.columns.map(c => `<td data-label="${c.label}">${formatCell(c, r[c.key])}</td>`).join('')}
+            <td class="cell-actions">
+              <div class="rowbtns">
+                <button class="iconbtn" title="Düzenle" data-act="edit" data-id="${r.id}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></button>
+                <button class="iconbtn danger" title="Sil" data-act="del" data-id="${r.id}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2m2 0-1 14a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2L6 6"/></svg></button>
+              </div>
+            </td>
+          </tr>`).join('')}
+      </tbody>
+    </table>`;
+
+  host.innerHTML = `
+    <div class="view-head">
+      <div class="view-head-left">
+        <button class="back-btn" onclick="goHome()">← Ana Sayfa</button>
+        <h2>${cfg.title}</h2>
+      </div>
+      <div class="view-actions">
+        <button class="ghost" onclick="openCustomerModal()">+ Müşteri</button>
+        <button class="ghost" onclick="openModuleModal('stok')">+ Filtre</button>
+        <button class="primary" onclick="openModuleModal('${name}')">${cfg.addLabel}</button>
+      </div>
+    </div>
+    <div class="panel"><div style="padding:0;">${rowsHtml}</div></div>
+  `;
+  host.querySelectorAll('button[data-act]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const id = btn.dataset.id, act = btn.dataset.act;
+      if(act === 'edit') openModuleModal(name, id);
+      if(act === 'del') deleteModuleRecord(name, id);
+    });
+  });
+}
+function customerOptionsHtml(selected){
+  const opts = customers.map(c => `<option value="${c.id}" ${c.id===selected?'selected':''}>${escapeHtml(c.name)}</option>`).join('');
+  return `<option value="">Müşteri seçilmedi</option>` + opts;
+}
+function openModuleModal(name, id){
+  const cfg = MODULES[name];
+  modEditing = { module:name, id: id || null };
+  const record = id ? (moduleData[name]||[]).find(r => r.id === id) : null;
+  $('#modModalTitle').textContent = record ? `${cfg.recordName} Düzenle` : `Yeni ${cfg.recordName}`;
+  const host = $('#modFieldsHost');
+  host.innerHTML = cfg.fields.map(f => {
+    const val = record ? (record[f.key] ?? '') : '';
+    if(f.type === 'select'){
+      return `<div class="field"><label>${f.label}</label><select data-key="${f.key}">
+        ${f.options.map(o => `<option value="${o}" ${o===val?'selected':''}>${o}</option>`).join('')}
+      </select></div>`;
+    }
+    if(f.type === 'customer'){
+      return `<div class="field"><label>${f.label}</label><select data-key="${f.key}">${customerOptionsHtml(val)}</select></div>`;
+    }
+    return `<div class="field"><label>${f.label}</label><input data-key="${f.key}" type="${f.type}" placeholder="${f.placeholder||''}" value="${escapeHtml(val)}"></div>`;
+  }).join('');
+  $('#modOverlay').classList.add('show');
+}
+function closeModuleModal(){ $('#modOverlay').classList.remove('show'); modEditing = { module:null, id:null }; }
+function saveModuleRecord(){
+  const { module, id } = modEditing;
+  if(!module) return;
+  const cfg = MODULES[module];
+  const host = $('#modFieldsHost');
+  const data = {};
+  let missingRequired = false;
+  cfg.fields.forEach(f => {
+    const el = host.querySelector(`[data-key="${f.key}"]`);
+    const v = el ? el.value : '';
+    if(f.required && !v){ missingRequired = f; }
+    data[f.key] = v;
+  });
+  if(missingRequired){ showToast(`${missingRequired.label} gerekli`); return; }
+  if(!moduleData[module]) moduleData[module] = [];
+  if(id){
+    const idx = moduleData[module].findIndex(r => r.id === id);
+    moduleData[module][idx] = { ...moduleData[module][idx], ...data };
+    showToast(`${cfg.recordName} güncellendi`);
+  } else {
+    moduleData[module].push({ id: uid(), ...data });
+    showToast(`${cfg.recordName} eklendi`);
+  }
+  saveModuleData(module);
+  closeModuleModal();
+  renderModuleView(module);
+}
+function deleteModuleRecord(module, id){
+  if(!confirm('Bu kayıt silinsin mi?')) return;
+  moduleData[module] = (moduleData[module]||[]).filter(r => r.id !== id);
+  saveModuleData(module);
+  renderModuleView(module);
+  showToast('Kayıt silindi');
+}
+
+/* ============ BU HAFTA BAKIMLAR ============ */
+function renderBuHafta(){
+  const host = document.getElementById('view-buhafta');
+  const enriched = customers
+    .map(c => ({ c, s: getStatus(c) }))
+    .filter(({s}) => s.daysLeft !== null && s.daysLeft <= 7)
+    .sort((a,b) => a.s.daysLeft - b.s.daysLeft);
+
+  const rowsHtml = enriched.length === 0 ? `
+    <div class="empty">
+      <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 8v5l3 2"/></svg>
+      <b>Bu hafta bakımı gelen müşteri yok</b>
+      Tarihi gelen veya 7 gün içinde gelecek müşteriler burada listelenir.
+    </div>` : `
+    <table>
+      <thead><tr><th>Müşteri</th><th>Telefon</th><th>Sonraki değişim</th><th>Durum</th><th></th></tr></thead>
+      <tbody>
+        ${enriched.map(({c, s}) => {
+          const lbl = statusLabel(s);
+          return `
+          <tr>
+            <td data-label="Müşteri"><div class="name">${escapeHtml(c.name)}</div>${c.model ? `<div class="sub">${escapeHtml(c.model)}</div>`:''}</td>
+            <td class="mono" data-label="Telefon">${c.phone ? escapeHtml(c.phone) : '—'}</td>
+            <td class="mono" data-label="Sonraki değişim">${s.next ? fmt(s.next) : '—'}</td>
+            <td data-label="Durum"><span class="pill ${lbl.cls}"><span class="dot"></span>${lbl.text}</span></td>
+            <td class="cell-actions">
+              <div class="rowbtns">
+                <button class="iconbtn done" title="WhatsApp'tan hatırlat" data-wa="${c.id}">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.5 8.5 0 0 1-12.36 7.55L3 20l1.06-5.44A8.5 8.5 0 1 1 21 11.5Z"/><path d="M8.5 9.5c.3 2.5 2.5 4.7 5 5"/></svg>
+                </button>
+              </div>
+            </td>
+          </tr>`;
+        }).join('')}
+      </tbody>
+    </table>`;
+
+  host.innerHTML = `
+    <div class="view-head">
+      <div class="view-head-left">
+        <button class="back-btn" onclick="goHome()">← Ana Sayfa</button>
+        <h2>Bu Hafta Bakımlar</h2>
+      </div>
+      <div class="view-actions">
+        <button class="ghost" onclick="openCustomerModal()">+ Müşteri</button>
+        <button class="ghost" onclick="openModuleModal('stok')">+ Filtre</button>
+      </div>
+    </div>
+    <div class="info-list" style="margin-top:0; margin-bottom:16px;">
+      <li>Tarihi gelmiş (gecikmiş) ve önümüzdeki 7 gün içinde bakımı gelecek müşteriler listelenir.</li>
+      <li>WhatsApp ikonuna basınca müşterinin numarasıyla WhatsApp açılır ve mesaj hazır gelir — göndermek için sadece "Gönder" tuşuna basmanız yeterli.</li>
+    </div>
+    <div class="panel"><div>${rowsHtml}</div></div>
+  `;
+  host.querySelectorAll('[data-wa]').forEach(btn => {
+    btn.addEventListener('click', () => sendWaReminder(btn.dataset.wa));
+  });
+}
+
+/* ============ OLAY DİNLEYİCİLER ============ */
+$('#quickCustomerBtn').addEventListener('click', () => openCustomerModal(null));
+$('#quickFilterBtn').addEventListener('click', () => openModuleModal('stok'));
+$('#addBtn').addEventListener('click', () => openCustomerModal(null));
+$('#hatFilterBtn').addEventListener('click', () => openModuleModal('stok'));
+$('#closeModal').addEventListener('click', closeCustomerModal);
+$('#cancelBtn').addEventListener('click', closeCustomerModal);
+$('#saveBtn').addEventListener('click', saveCustomer);
+$('#overlay').addEventListener('click', e => { if(e.target.id === 'overlay') closeCustomerModal(); });
+$('#modCloseModal').addEventListener('click', closeModuleModal);
+$('#modCancelBtn').addEventListener('click', closeModuleModal);
+$('#modSaveBtn').addEventListener('click', saveModuleRecord);
+$('#modOverlay').addEventListener('click', e => { if(e.target.id === 'modOverlay') closeModuleModal(); });
+$('#searchInput').addEventListener('input', renderHatirlatma);
+$('#sortSel').addEventListener('change', renderHatirlatma);
+
+/* ============ YEDEKLEME (Dışa Aktar / İçe Aktar) ============ */
+function getAllStorageKeys(){
+  const keys = [STORE_KEY];
+  Object.values(MODULES).forEach(m => keys.push(m.storeKey));
+  return keys;
+}
+function exportBackup(){
+  const keys = getAllStorageKeys();
+  const data = {};
+  keys.forEach(k => {
+    const v = localStorage.getItem(k);
+    if(v !== null) data[k] = v;
+  });
+  const payload = { app: document.title, exportedAt: new Date().toISOString(), data };
+  const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  const stamp = new Date().toISOString().slice(0,10);
+  a.href = url;
+  a.download = `yedek-${stamp}.json`;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  URL.revokeObjectURL(url);
+  showToast('Yedek dosyası indirildi');
+}
+function importBackupFile(file){
+  if(!file) return;
+  const reader = new FileReader();
+  reader.onload = (e) => {
+    try{
+      const payload = JSON.parse(e.target.result);
+      if(!payload || !payload.data) throw new Error('geçersiz dosya');
+      if(!confirm('Mevcut veriler yedekteki verilerle değiştirilecek. Devam edilsin mi?')) return;
+      Object.entries(payload.data).forEach(([k, v]) => localStorage.setItem(k, v));
+      showToast('Yedek geri yüklendi, sayfa yenileniyor...');
+      setTimeout(() => location.reload(), 900);
+    }catch(err){
+      showToast('Yedek dosyası okunamadı, geçerli bir dosya seçin');
+    }
+  };
+  reader.readAsText(file);
+}
+$('#backupBtn').addEventListener('click', () => $('#backupOverlay').classList.add('show'));
+$('#backupCloseModal').addEventListener('click', () => $('#backupOverlay').classList.remove('show'));
+$('#backupOverlay').addEventListener('click', e => { if(e.target.id === 'backupOverlay') $('#backupOverlay').classList.remove('show'); });
+$('#backupExportBtn').addEventListener('click', exportBackup);
+$('#backupImportBtn').addEventListener('click', () => {
+  const file = $('#backupFileInput').files[0];
+  if(!file){ showToast('Önce bir yedek dosyası seçin'); return; }
+  importBackupFile(file);
+});
+
+/* ============ PIN KİLİT EKRANI ============ */
+const PIN_KEY = 'app_pin_hash_v1';
+const SEC_Q_KEY = 'app_sec_q_v1';
+const SEC_A_KEY = 'app_sec_a_v1';
+let pinMode = null; // 'setup' | 'login' | 'recover'
+
+async function sha256Hex(text){
+  const enc = new TextEncoder().encode(text);
+  const buf = await crypto.subtle.digest('SHA-256', enc);
+  return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2,'0')).join('');
+}
+
+function showHide(el, show){ el.classList.toggle('hidden', !show); }
+
+function clearLockInputs(){
+  $('#pinInput1').value = '';
+  $('#pinInput2').value = '';
+  $('#secQuestionInput').value = '';
+  $('#secAnswerInput').value = '';
+  $('#recoverAnswerInput').value = '';
+  $('#pinError').textContent = '';
+}
+
+function initLock(){
+  const stored = localStorage.getItem(PIN_KEY);
+  if(!stored){
+    pinMode = 'setup';
+    $('#lockTitle').textContent = 'PIN Oluştur';
+    $('#lockSubtitle').textContent = 'Uygulamayı korumak için 4-6 haneli bir PIN ve PIN\'inizi unutursanız kullanılacak bir güvenlik sorusu belirleyin.';
+    showHide($('#pinFields'), true);
+    showHide($('#secFields'), true);
+    showHide($('#recoverFields'), false);
+    $('#pinInput2').classList.remove('hidden');
+    $('#pinInput2').placeholder = 'PIN tekrar';
+    $('#pinSubmitBtn').textContent = 'PIN Oluştur';
+    showHide($('#pinForgotBtn'), false);
+    showHide($('#pinBackBtn'), false);
+  } else {
+    pinMode = 'login';
+    $('#lockTitle').textContent = 'PIN Girin';
+    $('#lockSubtitle').textContent = 'Devam etmek için PIN kodunuzu girin.';
+    showHide($('#pinFields'), true);
+    showHide($('#secFields'), false);
+    showHide($('#recoverFields'), false);
+    $('#pinInput2').classList.add('hidden');
+    $('#pinSubmitBtn').textContent = 'Devam Et';
+    showHide($('#pinForgotBtn'), true);
+    showHide($('#pinBackBtn'), false);
+  }
+  clearLockInputs();
+  setTimeout(() => $('#pinInput1').focus(), 100);
+}
+
+function startRecovery(){
+  const secQ = localStorage.getItem(SEC_Q_KEY);
+  if(!secQ){
+    if(confirm('Güvenlik sorunuz kayıtlı değil. PIN sıfırlanacak, müşteri/iş verileriniz silinmeyecek. Devam edilsin mi?')){
+      localStorage.removeItem(PIN_KEY);
+      localStorage.removeItem(SEC_Q_KEY);
+      localStorage.removeItem(SEC_A_KEY);
+      initLock();
+    }
+    return;
+  }
+  pinMode = 'recover';
+  $('#lockTitle').textContent = 'PIN Kurtarma';
+  $('#lockSubtitle').textContent = 'Yeni PIN belirleyebilmek için güvenlik sorunuzu cevaplayın.';
+  showHide($('#pinFields'), false);
+  showHide($('#secFields'), false);
+  showHide($('#recoverFields'), true);
+  $('#recoverQuestionText').textContent = secQ;
+  $('#pinSubmitBtn').textContent = 'Doğrula';
+  showHide($('#pinForgotBtn'), false);
+  showHide($('#pinBackBtn'), true);
+  clearLockInputs();
+  setTimeout(() => $('#recoverAnswerInput').focus(), 100);
+}
+
+async function submitPin(){
+  const errEl = $('#pinError');
+  errEl.textContent = '';
+
+  if(pinMode === 'recover'){
+    const ans = $('#recoverAnswerInput').value.trim().toLowerCase();
+    if(!ans){ errEl.textContent = 'Cevabınızı girin'; return; }
+    const hash = await sha256Hex(ans);
+    if(hash === localStorage.getItem(SEC_A_KEY)){
+      localStorage.removeItem(PIN_KEY);
+      localStorage.removeItem(SEC_Q_KEY);
+      localStorage.removeItem(SEC_A_KEY);
+      showToast('Doğrulandı, yeni bir PIN belirleyin');
+      initLock();
+    } else {
+      errEl.textContent = 'Cevap hatalı, tekrar deneyin';
+    }
+    return;
+  }
+
+  const p1 = $('#pinInput1').value.trim();
+  if(!/^\d{4,6}$/.test(p1)){
+    errEl.textContent = 'PIN 4-6 haneli rakamlardan oluşmalı';
+    return;
+  }
+  if(pinMode === 'setup'){
+    const p2 = $('#pinInput2').value.trim();
+    if(p1 !== p2){
+      errEl.textContent = 'Girdiğiniz PIN\'ler eşleşmiyor';
+      return;
+    }
+    const q = $('#secQuestionInput').value.trim();
+    const a = $('#secAnswerInput').value.trim();
+    if(!q || !a){
+      errEl.textContent = 'Güvenlik sorusu ve cevabı gerekli';
+      return;
+    }
+    const pinHash = await sha256Hex(p1);
+    const ansHash = await sha256Hex(a.toLowerCase());
+    localStorage.setItem(PIN_KEY, pinHash);
+    localStorage.setItem(SEC_Q_KEY, q);
+    localStorage.setItem(SEC_A_KEY, ansHash);
+    unlockApp();
+  } else {
+    const hash = await sha256Hex(p1);
+    if(hash === localStorage.getItem(PIN_KEY)){
+      unlockApp();
+    } else {
+      errEl.textContent = 'Hatalı PIN, tekrar deneyin';
+      $('#pinInput1').value = '';
+      $('#pinInput1').focus();
+    }
+  }
+}
+
+function unlockApp(){
+  $('#lockScreen').classList.add('hidden');
+  document.body.style.overflow = '';
+}
+
+$('#pinSubmitBtn').addEventListener('click', submitPin);
+document.querySelectorAll('#lockScreen input').forEach(inp => {
+  inp.addEventListener('keydown', e => { if(e.key === 'Enter') submitPin(); });
+});
+$('#pinForgotBtn').addEventListener('click', startRecovery);
+$('#pinBackBtn').addEventListener('click', initLock);
+
+document.body.style.overflow = 'hidden';
+initLock();
+
+loadCustomers();
+</script>
+</body>
+</html>
